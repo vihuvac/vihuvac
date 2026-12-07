@@ -50,11 +50,11 @@
 
 ```text
 💬 Programming Languages: 
-Kotlin                   19 hrs 41 mins      ███████████████░░░░░░░░░░   58.72 % 
-Other                    4 hrs 56 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
-Markdown                 3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
-Bash                     1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
-TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+Kotlin                   24 hrs 5 mins       ████████████████░░░░░░░░░   63.43 % 
+Other                    5 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Markdown                 3 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
+Bash                     1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+TypeScript               1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
 ```
 <!--END_SECTION:waka-->
 
