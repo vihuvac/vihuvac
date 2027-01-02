@@ -50,11 +50,11 @@
 
 ```text
 💬 Programming Languages: 
-Bash                     2 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   28.38 % 
-TypeScript               2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   25.08 % 
-Markdown                 1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
-JSON                     1 hr 9 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
-YAML                     42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
+Bash                     2 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   24.98 % 
+TypeScript               2 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
+Markdown                 1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
+JSON                     1 hr 9 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
+HTTP Request             1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
 ```
 <!--END_SECTION:waka-->
 
